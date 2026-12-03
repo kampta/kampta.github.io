@@ -374,6 +374,7 @@
       ["2024", "“Style Similarity in Diffusion Models” & “LiFT” accepted to ECCV 2024"],
       ["2023", "ASIC, SHACIRA & Chop&Learn at ICCV 2023; “Teaching Matters” at CVPR 2023"],
       ["May 2023", "Defended PhD at UMD; joined Tesla Optimus"],
+      ["2020", "“LayoutTransformer” — the first work to use transformers for 3D design (ICCV 2021)"],
       ["Awards", "Outstanding Reviewer CVPR 2022 · Outstanding GRA, UMD · Kulkarni Fellow"]
     ];
     var ul = el("ul", "timeline");
