@@ -1,5 +1,5 @@
 /* ==========================================================================
-   kamal.agent — a tiny, server-less conversational interface.
+   kamal — a tiny, server-less conversational interface.
    No LLM, no deps: Kamal's story, structured, streamed.
    ========================================================================== */
 (function () {
@@ -316,17 +316,17 @@
   }
 
   function renderNews(container) {
-    var optimus = [
-      { date: "Sep 2023", t: "Multi-task learning & recovering from failures",
-        x: "https://x.com/Tesla_Optimus/status/1705728820693668189",
-        thumb: "/assets/optimus-2023.jpg" },
+    var optimus = [ // newest first
+      { date: "May 2025", t: "Scaling with human data",
+        x: "https://x.com/Tesla_Optimus/status/1925047336256078302",
+        thumb: "/assets/optimus-2025.jpg" },
       { date: "2024", t: "Reliable, useful tasks for real-world use cases",
         yt: "DrNcXgoFv20", thumb: "/assets/optimus-2024.jpg" },
       { date: "Oct 2024", t: "Public demo — 20+ robots interacting, dancing, serving drinks",
         yt: "agrfdLcE8qc", thumb: "/assets/optimus-2024-demo.jpg" },
-      { date: "May 2025", t: "Scaling with human data",
-        x: "https://x.com/Tesla_Optimus/status/1925047336256078302",
-        thumb: "/assets/optimus-2025.jpg" }
+      { date: "Sep 2023", t: "Multi-task learning & recovering from failures",
+        x: "https://x.com/Tesla_Optimus/status/1705728820693668189",
+        thumb: "/assets/optimus-2023.jpg" }
     ];
 
     var grid = el("div", "vidgrid");
